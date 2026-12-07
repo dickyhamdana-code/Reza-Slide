@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Indeks Harga dan Inflasi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#0b1020;--fg:#eef1ff;--mu:#9aa6d0;--c:#161d3a;--l:#2a3466;--a:#5eead4;--b:#a78bfa;--w:#fbbf24;--r:#fb7185;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f3f5ff;--fg:#131936;--mu:#566090;--c:#fff;--l:#d5dbf5;--a:#0d9488;--b:#6d44e0;--w:#b45309;--r:#e11d48}}
+:root[data-theme=dark]{--bg:#0b1020;--fg:#eef1ff;--mu:#9aa6d0;--c:#161d3a;--l:#2a3466;--a:#5eead4;--b:#a78bfa;--w:#fbbf24;--r:#fb7185}
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before,body::after{content:"";position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.28;animation:fl 18s ease-in-out infinite alternate;pointer-events:none}
+body::before{background:var(--b);left:-20vmax;top:-20vmax}body::after{background:var(--a);right:-25vmax;bottom:-25vmax;animation-delay:-9s}
+@keyframes fl{to{transform:translate(12vmax,8vmax) scale(1.2)}}
+.s{position:absolute;inset:0 0 64px;padding:clamp(20px,5vw,64px);overflow:auto;display:flex;flex-direction:column;justify-content:center;gap:14px;opacity:0;visibility:hidden;transform:translateX(60px) scale(.97);transition:all .8s cubic-bezier(.2,.8,.2,1)}
+.s.on{opacity:1;visibility:visible;transform:none}.s.pv{transform:translateX(-60px) scale(.97)}
+.r{opacity:0}.on .r{animation:up .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*100ms + 250ms)}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(34px,7vw,76px);line-height:1.05;letter-spacing:-.03em}
+h2{font-size:clamp(26px,4.2vw,44px);letter-spacing:-.02em}
+.g{background:linear-gradient(90deg,var(--a),var(--b),var(--w));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:200%}}
+.k{color:var(--a);font-weight:700;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+p,li{color:var(--mu)}.s>*{max-width:1000px;width:100%;margin-inline:auto}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cd{background:var(--c);border:1px solid var(--l);border-radius:18px;padding:18px;transition:transform .3s,border-color .3s}
+.cd:hover{transform:translateY(-4px);border-color:var(--a)}.cd b{color:var(--fg)}
+.cd .n{font-size:34px;font-weight:800;color:var(--a)}
+.tb{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer;color:var(--fg);background:var(--c);border:1px solid var(--l);border-radius:999px;padding:8px 16px;transition:all .25s}
+button:hover{border-color:var(--a)}button.on{background:linear-gradient(90deg,var(--a),var(--b));color:#06101f;border-color:transparent;font-weight:700}
+.pn{display:none}.pn.on{display:block;animation:up .5s both}
+input{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--l);border-radius:12px;padding:10px 12px;width:100%}
+label{font-size:13px;color:var(--mu)}
+.out{font-size:clamp(34px,6vw,60px);font-weight:800;color:var(--a);line-height:1.1}
+.bar{height:12px;border-radius:9px;background:var(--l);overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--a),var(--b));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:14px}.row b{color:var(--fg)}
+.tag{display:inline-block;padding:3px 12px;border-radius:99px;background:var(--l);color:var(--fg);font-size:13px}
+code{background:var(--bg);border:1px solid var(--l);padding:2px 8px;border-radius:8px;color:var(--w);font-size:.95em}
+.nv{position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom,0px);height:64px;display:flex;align-items:center;justify-content:center;gap:14px;z-index:5}
+.pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:4px;background:linear-gradient(90deg,var(--a),var(--b),var(--w));width:0;transition:width .6s;z-index:6}
+.ok{border-color:var(--a)!important;background:rgba(94,234,212,.16)}.no{border-color:var(--r)!important;background:rgba(251,113,133,.16)}
+.q button{display:block;width:100%;text-align:left;border-radius:14px;margin-top:8px}
+</style></head><body>
+<div class="pg" id="pg"></div>
+<section class="s on">
+<div class="k r">Media Pembelajaran Ekonomi · Ekonomi Kelas XI · KD 3.4 &amp; 4.4</div>
+<h1 class="r" style="--i:1">Indeks Harga<br>&amp; <span class="g">Inflasi</span></h1>
+<p class="r" style="--i:2;font-size:18px">Slide interaktif: pahami, hitung sendiri, lalu uji pemahamanmu.</p>
+<div class="cd r" style="--i:3"><b>Reza Andria Putra</b> · NIM 25053181<br>Pendidikan Ekonomi · Mata Kuliah Media Pembelajaran Ekonomi<br><small>Sumber: Modul Ekonomi Kelas XI, Basuki, S.Pd., M.M. (SMA Negeri 1 Praya), Kemendikbud 2020</small></div>
+<p class="r" style="--i:4;font-size:13px">Navigasi: tombol ← → , klik panah, atau geser layar.</p></section>
+
+<section class="s"><div class="k r">Peta konsep</div><h2 class="r" style="--i:1">Tiga kegiatan belajar</h2>
+<div class="gr">
+<div class="cd r" style="--i:2"><div class="n">01</div><b>Indeks Harga</b><p>Pengertian, jenis, tujuan, dan metode perhitungan.</p></div>
+<div class="cd r" style="--i:3"><div class="n">02</div><b>Inflasi</b><p>Laju, jenis, sebab, dampak, dan cara mengatasi.</p></div>
+<div class="cd r" style="--i:4"><div class="n">03</div><b>Permintaan &amp; Penawaran Uang</b><p>Motif Keynes dan teori kuantitas Irving Fisher.</p></div></div></section>
+
+<section class="s"><div class="k r">Kegiatan 1 · Indeks harga</div><h2 class="r" style="--i:1">Apa itu indeks harga?</h2>
+<p class="r" style="--i:2">Angka relatif (persen) yang memperlihatkan perubahan harga barang antarwaktu atau antartempat. Rumus dasar: <code>Indeks = Pn / Po × 100</code></p>
+<div class="gr r" style="--i:3">
+<div class="cd"><label>Harga tahun dasar (Po)</label><input id="po" type="number" value="8000"><br><br><label>Harga tahun dihitung (Pn)</label><input id="pn" type="number" value="10000"></div>
+<div class="cd"><label>Hasil indeks</label><div class="out" id="io">125</div><span class="tag" id="il">Naik 25% → inflasi</span><p style="margin-top:8px;font-size:13px">&gt;100 naik · &lt;100 turun (deflasi) · =100 tetap</p></div></div></section>
+
+<section class="s"><div class="k r">Jenis &amp; tujuan</div><h2 class="r" style="--i:1">Jenis indeks harga</h2>
+<div class="tb r" style="--i:2" data-g="j"><button class="on">IHK</button><button>IHP</button><button>IHPB</button><button>It &amp; Ib (NTP)</button><button>Saham</button></div>
+<div class="cd r" style="--i:3">
+<div class="pn on" data-g="j"><b>Indeks Harga Konsumen</b><p>Mengukur perubahan harga eceran barang dan jasa yang dikonsumsi masyarakat (fixed basket). Indikator utama inflasi.</p></div>
+<div class="pn" data-g="j"><b>Indeks Harga Produsen</b><p>Perubahan harga di tingkat produsen: pertanian, pertambangan-penggalian, industri pengolahan. Indikator dini harga grosir/eceran dan bahan penyusunan PDB.</p></div>
+<div class="pn" data-g="j"><b>Indeks Harga Perdagangan Besar</b><p>Perubahan harga grosir komoditas produksi dalam negeri, ekspor, dan impor.</p></div>
+<div class="pn" data-g="j"><b>Harga diterima (It) &amp; dibayar petani (Ib)</b><p>Nilai Tukar Petani = It : Ib × 100. Semakin tinggi NTP, semakin sejahtera petani.</p></div>
+<div class="pn" data-g="j"><b>Indeks harga saham</b><p>IHSI untuk tiap saham, IHSG untuk seluruh saham tercatat di Bursa Efek Indonesia.</p></div></div>
+<div class="tb r" style="--i:4"><span class="tag">Barometer ekonomi</span><span class="tag">Pedoman kebijakan perusahaan</span><span class="tag">Deflator</span><span class="tag">Pedoman pembelian</span><span class="tag">Acuan gaji buruh</span></div></section>
+
+<section class="s"><div class="k r">Metode perhitungan</div><h2 class="r" style="--i:1">Satu data, enam hasil</h2>
+<p class="r" style="--i:2">Contoh modul (5 barang, 2014→2015). Klik metode untuk melihat rumusnya.</p>
+<div class="cd r" style="--i:3" id="mt"></div><div class="cd r" style="--i:4"><code id="fm">Pilih metode di atas</code></div></section>
+
+<section class="s"><div class="k r">Kegiatan 2 · Inflasi</div><h2 class="r" style="--i:1">Hitung laju inflasi</h2>
+<p class="r" style="--i:2">Inflasi: harga umum cenderung naik terus-menerus. <code>Laju = (IHKt − IHKt-1) / IHKt-1 × 100%</code></p>
+<div class="gr r" style="--i:3"><div class="cd"><label>Indeks periode sebelumnya</label><input id="i0" type="number" value="110"><br><br><label>Indeks periode dihitung</label><input id="i1" type="number" value="112"></div>
+<div class="cd"><label>Laju inflasi</label><div class="out" id="lo">1,82%</div><span class="tag" id="lk">Inflasi ringan (&lt;10%)</span></div></div>
+<div class="tb r" style="--i:4"><span class="tag">Ringan &lt;10%</span><span class="tag">Sedang 10–30%</span><span class="tag">Berat 30–100%</span><span class="tag">Sangat berat &gt;100%</span></div></section>
+
+<section class="s"><div class="k r">Penyebab &amp; dampak</div><h2 class="r" style="--i:1">Mengapa harga naik?</h2>
+<div class="tb r" style="--i:2" data-g="p"><button class="on">Demand pull</button><button>Cost push</button><button>Uang beredar</button><button>Barang berkurang</button><button>Impor/Domestik</button></div>
+<div class="cd r" style="--i:3">
+<div class="pn on" data-g="p"><b>Demand pull inflation</b><p>Permintaan total naik melebihi penawaran, kurva D bergeser ke kanan, harga naik dari P ke P1.</p></div>
+<div class="pn" data-g="p"><b>Cost push inflation</b><p>Biaya produksi naik, kurva penawaran bergeser ke kiri, harga naik dan jumlah barang turun.</p></div>
+<div class="pn" data-g="p"><b>Jumlah uang beredar meningkat</b><p>Uang beredar bertambah sehingga produsen menaikkan harga.</p></div>
+<div class="pn" data-g="p"><b>Barang di pasar berkurang</b><p>Penawaran turun sedangkan permintaan tinggi, harga naik.</p></div>
+<div class="pn" data-g="p"><b>Imported &amp; domestic inflation</b><p>Impor dari negara yang sedang inflasi; atau belanja pemerintah naik/defisit anggaran.</p></div></div>
+<div class="gr r" style="--i:4"><div class="cd"><b style="color:var(--a)">Pihak untung</b><p>Eksportir/penjual, debitur, spekulan, berpenghasilan tinggi.</p></div><div class="cd"><b style="color:var(--r)">Pihak rugi</b><p>Importir/pembeli, kreditur, berpenghasilan tetap, berpenghasilan rendah.</p></div></div></section>
+
+<section class="s"><div class="k r">Mengatasi inflasi</div><h2 class="r" style="--i:1">Tiga kelompok kebijakan</h2>
+<div class="gr">
+<div class="cd r" style="--i:2"><b>Moneter (Bank Sentral)</b><p>Politik diskonto, operasi pasar terbuka, cadangan kas, kredit selektif (5C), dorongan moral.</p></div>
+<div class="cd r" style="--i:3"><b>Fiskal (Pemerintah)</b><p>Sistem perpajakan, politik anggaran (surplus menekan inflasi), pinjaman pemerintah (SUN).</p></div>
+<div class="cd r" style="--i:4"><b>Nonmoneter &amp; nonfiskal</b><p>Tambah produksi, kebijakan upah riil, kontrol harga maksimum.</p></div></div>
+<p class="r" style="--i:5">Inti: mengurangi uang beredar dan menambah barang agar harga stabil.</p></section>
+
+<section class="s"><div class="k r">Kegiatan 3 · Uang</div><h2 class="r" style="--i:1">Permintaan &amp; penawaran uang</h2>
+<div class="gr r" style="--i:2"><div class="cd"><b>Motif Keynes</b><p>Transaksi, berjaga-jaga (bergantung pendapatan), spekulasi (bergantung suku bunga).</p></div>
+<div class="cd"><b>Teori kuantitatif Fisher</b><p><code>M × V = P × T</code><br>M uang beredar, V kecepatan, P harga, T jumlah barang.</p></div></div>
+<div class="gr r" style="--i:3"><div class="cd"><label>M (Rp miliar)</label><input id="m" type="number" value="5"><br><br><label>V (kali/tahun)</label><input id="v" type="number" value="5"><br><br><label>P (Rp/unit)</label><input id="p" type="number" value="25000"></div>
+<div class="cd"><label>T = M×V / P (unit barang)</label><div class="out" id="t">1.000.000</div></div></div></section>
+
+<section class="s"><div class="k r">Evaluasi</div><h2 class="r" style="--i:1">Uji pemahamanmu</h2><div class="r q" style="--i:2" id="qz"></div><div class="out r" style="--i:3;font-size:28px" id="sc"></div></section>
+
+<div class="nv"><button id="pb">←</button><span id="ct" style="min-width:56px;text-align:center;color:var(--mu)"></span><button id="nb">→</button></div>
+<script>
+const S=[...document.querySelectorAll('.s')],$=i=>document.getElementById(i);let n=0;
+function go(i){i=Math.max(0,Math.min(S.length-1,i));S.forEach((s,k)=>{s.classList.toggle('on',k==i);s.classList.toggle('pv',k<i)});n=i;
+$('pg').style.width=(i+1)/S.length*100+'%';$('ct').textContent=(i+1)+' / '+S.length;
+document.querySelectorAll('#mt .bar i').forEach(b=>b.style.width=i==4?b.dataset.w:0)}
+$('pb').onclick=()=>go(n-1);$('nb').onclick=()=>go(n+1);
+addEventListener('keydown',e=>{if(/INPUT/.test(e.target.tagName))return;if(['ArrowRight','PageDown',' '].includes(e.key))go(n+1);if(['ArrowLeft','PageUp'].includes(e.key))go(n-1)});
+let x0;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>70&&!/INPUT/.test(e.target.tagName))go(n+(d<0?1:-1))});
+document.querySelectorAll('.tb[data-g]').forEach(t=>t.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{t.querySelectorAll('button').forEach(o=>o.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.pn[data-g="'+t.dataset.g+'"]').forEach((p,k)=>p.classList.toggle('on',k==i))}));
+const f=(v,d=2)=>v.toLocaleString('id-ID',{maximumFractionDigits:d,minimumFractionDigits:d});
+function c1(){const a=+$('po').value,b=+$('pn').value;if(!a)return;const x=b/a*100;$('io').textContent=f(x,x%1?2:0);$('il').textContent=x>100?'Naik '+f(x-100)+'% → inflasi':x<100?'Turun '+f(100-x)+'% → deflasi':'Harga tetap'}
+function c2(){const a=+$('i0').value,b=+$('i1').value;if(!a)return;const r=(b-a)/a*100,q=Math.abs(r);$('lo').textContent=f(r)+'%';$('lk').textContent=r<0?'Deflasi':q<10?'Inflasi ringan (<10%)':q<30?'Inflasi sedang (10–30%)':q<100?'Inflasi berat (30–100%)':'Inflasi sangat berat (>100%)'}
+function c3(){const p=+$('p').value;if(p)$('t').textContent=f(+$('m').value*1e9*+$('v').value/p,0)}
+[['po','pn',c1],['i0','i1',c2],['m','v',c3],['p','p',c3]].forEach(a=>a.slice(0,2).forEach(i=>$(i).oninput=a[2]));
+const M=[['Agregatif sederhana',104.55,'IA = ΣPn / ΣPo × 100 = 2.300 / 2.200'],['Laspeyres (Qo)',105.00,'IL = ΣPn·Qo / ΣPo·Qo × 100 = 210.000 / 200.000'],['Paasche (Qn)',101.04,'IP = ΣPn·Qn / ΣPo·Qn × 100 = 242.500 / 240.000'],['Drobisch-Bowley',103.02,'ID = (IL + IP) / 2'],['Irving Fisher',103.00,'IF = √(IL × IP), indeks ideal'],['Marshall-Edgeworth',102.84,'IM = Σ(Qo+Qn)Pn / Σ(Qo+Qn)Po × 100']];
+$('mt').innerHTML=M.map((m,i)=>`<div style="cursor:pointer" onclick="$('fm').textContent='${m[2]}'"><div class="row"><span>${m[0]}</span><b>${m[1].toFixed(2).replace('.',',')}</b></div><div class="bar"><i data-w="${(m[1]-100)/6*100}%"></i></div></div>`).join('');
+const Q=[['Indeks harga = 100 berarti…',['Harga naik','Harga turun','Harga tetap'],2],['Kurva permintaan bergeser ke kanan menyebabkan…',['Demand pull inflation','Cost push inflation','Deflasi'],0],['Indeks Laspeyres memakai penimbang…',['Kuantitas tahun dasar (Qo)','Kuantitas tahun dihitung (Qn)','Harga tahun dasar'],0],['Pada rumus MV = PT, T adalah…',['Jumlah uang beredar','Kecepatan peredaran uang','Jumlah barang diperdagangkan'],2]];let sc=0,dn=0;
+$('qz').innerHTML=Q.map((q,i)=>`<div class="cd" style="margin-bottom:10px"><b>${i+1}. ${q[0]}</b>${q[1].map((o,k)=>`<button data-q="${i}" data-k="${k}">${o}</button>`).join('')}</div>`).join('');
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const p=b.parentElement;if(p.dataset.d)return;p.dataset.d=1;const q=Q[b.dataset.q],ok=b.dataset.k==q[2];b.classList.add(ok?'ok':'no');if(!ok)p.children[q[2]+1].classList.add('ok');sc+=ok;dn++;if(dn==Q.length)$('sc').textContent='Skor: '+sc+' / '+Q.length+(sc==Q.length?' — sempurna!':' — ulangi materinya ya')});
+go(0);
+</script></body></html>
